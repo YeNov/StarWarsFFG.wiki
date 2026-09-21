@@ -1,0 +1,72 @@
+# 16. More worth knowing
+
+Smaller features and settings the earlier chapters don't need, gathered here so you know they
+exist. Everything lives under **Configure Settings → Star Wars FFG** unless stated otherwise.
+
+## Running a different game, or a translated one
+
+- **Ruleset Settings → Configure Ruleset**: **Choose Ruleset** switches the dice and symbols
+  between Star Wars and **Genesys**, plus the vehicle range system, the skill theme and whether the
+  Force die appears in the roller.
+- **Localization Settings → Configure Localization**: rename **Credits**, **Obligation**, **Duty**,
+  **Morality** and **Conflict** to whatever your game calls them, and sort skills by their
+  translated names.
+- **Skill List Import**: import a JSON skill list, which then feeds the skill theme and every new
+  actor. This is the supported way to add or replace skills.
+
+## More content
+
+- **Adversaries Dataset Importer**, next to the OggDude importer in the Compendium sidebar footer,
+  imports an SWA adversary set: a quick NPC library. See [chapter 1](Tutorial-01-Setting-up-content-for-character-creation).
+
+## Rolling without a sheet
+
+- The **d20 button in the chat controls** opens an empty dice pool for an ad-hoc roll.
+- **Drag a weapon or a skill onto the hotbar** to make a macro that rolls it.
+- **Enable Roll Audio** and its playlist setting let rolls play a sound.
+
+## Items and gear
+
+- **Item modifiers and attachments.** Item sheets can add modifiers, install attachments, set ranks
+  and switch individual modifiers on or off; the cog opens a modifier in its own window. Vehicle
+  attachments count against hard points. This is the homebrew layer under
+  [chapter 6](Tutorial-06-Edit-Mode-and-Active-Effects)'s Active Effects.
+- **Damaged items.** An item's damage condition adds setback to rolls with it, and a badly damaged
+  one refuses to roll at all.
+- **Sheet Options** hold more per-document toggles than the chapters mention: Enable Force Pool,
+  Enable Strain Threshold, Enable Critical Injuries, Enable Auto Soak Calculation and a per-actor
+  healing item name; vehicles add Enable Hyperdrive, Enable Sensors and their defence zone layout;
+  items add Enable Price and Enable Rarity.
+
+## Look and feel
+
+- **UI Settings → Configure UI**: the UI theme, a replacement paused icon, and the six colours for
+  token wound and strain bars. It also holds **Dice Simulation Mode** and **Dice Simulation
+  Count**, which drive the "Success chance" figure in the roll dialog
+  ([chapter 9](Tutorial-09-Changing-a-roll-before-and-after)).
+- **Show Minion Count** and **Show Adversary Count** put group size and Adversary ranks on tokens.
+- **Prepend Adjective to rival tokens** gives unlinked rival tokens a random adjective, so three
+  bounty hunters aren't all called the same thing.
+
+## Writing prep notes
+
+- **Dice glyphs in text.** Typing `:advantage:`, `:average:` or `[AB]` in a journal entry or chat
+  message renders the symbol or dice. Handy for writing encounters.
+- **The pop-out editor**, the expand button on any description field, is where those glyphs are
+  easiest to insert.
+
+## Other bits
+
+- **Tour Management** (Foundry's own Game Settings) has two guided tours: **Actor Guide** and
+  **Edit Mode**. Both use the Default sheet.
+- **Homestead actors** are a separate actor type with Description, Upgrades and Item Storage tabs,
+  on the Default sheet only.
+- **Show GM Characters in Group Manager** adds GM-owned characters to the party list
+  ([chapter 4](Tutorial-04-Group-Manager-Destiny-and-granting-XP)).
+- **Enable Old World Compatability** helps worlds carried over from much older system versions.
+- **Repair commands.** If content imported from a pack has broken effects or duplicated talents, a
+  GM can run these in the browser console (F12), starting with a dry run:
+  `game.starwarsffg.repairModifierEffects({dryRun: true})`, plus `repairCareerSkillEffects`,
+  `repairDuplicateTalents` and `reconcileModifierEffects`.
+
+Back to the [contents](Tutorial).
