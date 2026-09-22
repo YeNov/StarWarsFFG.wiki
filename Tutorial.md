@@ -22,7 +22,7 @@ Screenshots show both wherever the two look different. The Codex sheet has its o
 7. [Spending XP as you play](Tutorial-07-Spending-XP-as-you-play)
 8. [Rolling against adversaries](Tutorial-08-Rolling-against-adversaries), and how a target's defence changes the pool
 9. [Changing a roll, before and after](Tutorial-09-Changing-a-roll-before-and-after): editing the pool in the dialog, and
-   rerolling, adding or removing dice on a posted card
+   rerolling, turning, adding or removing dice on a posted card
 10. [Initiative and the combat tracker](Tutorial-10-Initiative-and-the-combat-tracker)
 11. [Vehicles: crew and rolling](Tutorial-11-Vehicles-crew-and-rolling)
 12. [Apply Damage and Apply Crit](Tutorial-12-Apply-Damage-and-Apply-Crit), and ammo

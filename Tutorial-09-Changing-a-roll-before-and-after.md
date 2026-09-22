@@ -35,18 +35,25 @@ Once the card is in chat, the dice on it can still be changed. **Right-click** a
 get its menu:
 
 - **Reroll die** — pick a die type and roll it again in place.
+- **Turn to adjacent face** — for the Unmatched Fortune signature ability. The window shows the
+  face the die rolled, already selected and marked *Current*, then every face that shares an edge
+  with it on the real die. Click one and **Confirm** to turn the die to it. Not offered on Force
+  dice, which the ability can't turn.
 - **Add a die** — roll extra dice into the result. Pick the type and how many.
+- **Add result** — add symbols directly (a success, an advantage, a Triumph) without rolling
+  anything. Click a symbol to add one, right-click it to subtract one. The symbols go on the roll,
+  not on the die you clicked.
 - **Remove die** — takes that die and its symbols out, after a confirmation.
 
-**Right-click the card itself** (not a die) and the menu gains **Replace with dice / result**, with
-**Add result** for adding symbols directly — a success, an advantage, a Triumph — without rolling
-anything.
+**Right-click the card itself** (not a die) and Foundry's own message menu offers **Add result**
+and **Add a die** as well.
 
 Every edit recalculates the whole roll: successes, advantages, the net result, and whether the check
 passed. The card then carries a **✎ Modified** badge so nobody mistakes an edited roll for a fresh
 one.
 
 ![Right-click menu on a die in a posted roll](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-02-die-context-menu.webp)
+![The Turn to adjacent face window: the rolled face, marked Current, then every face that shares an edge with it](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-05-turn-adjacent-face.webp)
 ![The die picker (Add a die); the Add a result picker looks the same with symbols](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-03-add-die.webp)
 ![A card showing the ✎ Modified badge](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-04-modified-badge.webp)
 
@@ -56,6 +63,9 @@ one.
 - **A GM has to be connected** when a player's edit needs writing to someone else's message;
   otherwise it says "No active GM is connected to apply this change."
 - **Rerolled and added dice are really rolled**, so Dice So Nice animates them like any other roll.
+- **Turning a die rolls nothing and spends nothing.** Flip the Destiny Points the ability costs on
+  the Destiny Tracker as usual. Its neighbours follow the real FFG dice, so they can differ from the
+  faces you see around it on the 3D die.
 - **"This roll changed; please try again"** means someone else edited the same card first. Reopen
   the menu and redo your change.
 - **Editing doesn't rewind Apply Damage.** If you already applied damage or a crit from a card and
