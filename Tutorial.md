@@ -37,3 +37,4 @@ Screenshots show both wherever the two look different. The Codex sheet has its o
 
 - [PC Wizard guide](https://github.com/YeNov/StarWarsFFG/blob/main/docs/pc-wizard-guide.md): the full reference for the character wizard
 - [Codex II roll-in guide](https://github.com/YeNov/StarWarsFFG/blob/main/docs/codex-ii-roll-in-guide.md): turning on and using the Codex sheets
+- [Extra modules](Extra-Modules): optional add-ons, including the reSpecialized Force Presence morality rules

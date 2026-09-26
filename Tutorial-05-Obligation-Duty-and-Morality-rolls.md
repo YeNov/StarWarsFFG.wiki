@@ -52,3 +52,10 @@ Obligation came up. To roll in the open, turn off **Enable Private Group Manager
 **Configure Settings → Star Wars FFG → Group Manager Settings → Configure Group Manager**.
 
 Next: [Edit Mode and Active Effects](Tutorial-06-Edit-Mode-and-Active-Effects)
+
+## Using different Morality rules
+
+The reSpecialized project publishes an optional replacement for Morality — a ten-point
+Dark / Neutral / Light **Force Presence** scale with **Tranquility** alongside Conflict —
+and [Kelborn's SWFFG Force Presence](Extra-Modules) implements it. Under those rules the
+Morality score and the triggering roll described above no longer apply.
