@@ -40,6 +40,7 @@ SPECS: dict[str, list[str]] = {
     "01-02-oggdude-importer": ["chooseFile", "loadFile", "selectAll", "deleteExisting", "startImport"],
     "04-02-group-manager": ["bulkXp"],
     "06-01-sheet-options": ["editMode"],
+    "12-06-apply-parry": ["toggle", "supreme"],
 }
 
 

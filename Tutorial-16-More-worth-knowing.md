@@ -8,6 +8,9 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
 - **Ruleset Settings → Configure Ruleset**: **Choose Ruleset** switches the dice and symbols
   between Star Wars and **Genesys**, plus the vehicle range system, the skill theme and whether the
   Force die appears in the roller.
+- **Parry & Reflect → Configure Parry & Reflect**: the Vanilla or reSpecialized rules for Parry and
+  Reflect in Apply Damage, and which talent names count as them (see
+  [chapter 12](Tutorial-12-Apply-Damage-and-Apply-Crit)).
 - **Localization Settings → Configure Localization**: rename **Credits**, **Obligation**, **Duty**,
   **Morality** and **Conflict** to whatever your game calls them, and sort skills by their
   translated names.

@@ -44,6 +44,34 @@ it; the sheet gets the smaller number after soak. Only the GM gets the breakdown
 - **Beskar and Cortosis armour** stop Pierce and Breach entirely, including from an armour
   attachment. The GM's breakdown says so.
 
+### Parry and Reflect
+
+If the target has **Parry** and the attack was Melee, Brawl or Lightsaber, the dialog shows
+**Apply Parry**. If it has **Reflect** and the attack was Ranged or Gunnery, it shows **Apply
+Reflect**. Click it to have the target use the talent: the hit is reduced before soak, and the
+target suffers 3 strain in the same step (rivals suffer 3 wounds instead). Minions cannot
+voluntarily pay this cost and get no talent toggle.
+
+![Apply Parry in the Apply Damage dialog](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/12-06-apply-parry.webp)
+
+- The dialog never shows the target's ranks or how much is taken off; the GM's breakdown does.
+  Everyone else just sees "… parries." or "… deflects." under the damage line.
+- **Supreme Parry / Supreme Reflect** add a **Supreme: 1 strain** option, for a target that made
+  no combat check last turn. **Unarmed Parry** (or reSpecialized's **Unarmed Block**) adds
+  **Unarmed: −1 strain** against melee hits. Pick them yourself; the system can't tell which
+  applies.
+- The button is greyed out when paying the strain would incapacitate the target, and **Apply** is
+  greyed out while the cost you picked would. A talent already selected stays selected if strain
+  changes; turn it off yourself if you want to apply the hit without it.
+- If Foundry says the client that applies damage runs an older version, ask everyone to reload.
+
+The GM chooses the rules under **Configure Settings → Star Wars FFG → Parry & Reflect → Configure
+Parry & Reflect**: **Vanilla** (2 + ranks) or **reSpecialized**, and which talent names count
+for each. The reSpecialized option follows the fan ruleset's v.56: Block and Deflect cost 3
+strain and take a flat 4 off the hit, whatever the ranks, and the toggle reads **Apply Block** or
+**Apply Deflect**. Parry and Reflect, from characters built before reSpecialized replaced them,
+are treated the same way.
+
 ## Apply Crit
 
 The button is greyed out unless the weapon has a **Crit rating above 0** and the roll earned a
