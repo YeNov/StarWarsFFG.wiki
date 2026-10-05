@@ -3,7 +3,8 @@
 A walk-through of the parts of the system a new table needs most. Each chapter is short: what the
 feature is, where to find it, the steps, and the things that catch people out.
 
-The system has two sheet themes: **Default** and **Codex II**. Each user picks one for themselves.
+The system has two sheet themes: **Default** and **Codex II**. The GM sets the table's default under
+**Configure Settings → Star Wars FFG → Configure Codex**, and each user can pick their own there instead.
 Screenshots show both wherever the two look different. The Codex sheet has its own guide:
 [Codex II roll-in guide](https://github.com/YeNov/StarWarsFFG/blob/main/docs/codex-ii-roll-in-guide.md).
 
