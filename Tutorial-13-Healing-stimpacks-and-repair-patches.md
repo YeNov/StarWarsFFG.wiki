@@ -15,6 +15,8 @@ check yourself. It isn't a one-click item.
 ## GM: making a healing item
 
 1. Open the gear item (a Stimpack, say) and click **Sheet Options** in its title bar.
+   An item in a locked compendium has no Sheet Options button: right-click the compendium and
+   choose **Unlock** first.
 2. Set **Medical Item Type** to **Stimpack** or **Emergency Repair Patch**.
 3. Save.
 
