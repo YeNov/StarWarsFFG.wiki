@@ -51,7 +51,7 @@ By default the roll and the result are whispered to the GM, so players don't kno
 Obligation came up. To roll in the open, turn off **Enable Private Group Manager Table Rolls** under
 **Configure Settings → Star Wars FFG → Group Manager Settings → Configure Group Manager**.
 
-Next: [Edit Mode and Active Effects](Tutorial-06-Edit-Mode-and-Active-Effects)
+Next: [Setting up Adversary rank on a vehicle](Tutorial-05b-Setting-up-Adversary-rank-on-a-vehicle)
 
 ## Using different Morality rules
 

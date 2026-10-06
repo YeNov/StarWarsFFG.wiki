@@ -17,6 +17,9 @@ Screenshots show both wherever the two look different. The Codex sheet has its o
 4. [Group Manager, Destiny and granting XP](Tutorial-04-Group-Manager-Destiny-and-granting-XP)
 5. [Obligation, Duty and Morality rolls](Tutorial-05-Obligation-Duty-and-Morality-rolls)
 
+Once per ship, if you want one to be hard to hit:
+[Setting up Adversary rank on a vehicle](Tutorial-05b-Setting-up-Adversary-rank-on-a-vehicle)
+
 ## Part II: at the table
 
 6. [Edit Mode and Active Effects](Tutorial-06-Edit-Mode-and-Active-Effects)

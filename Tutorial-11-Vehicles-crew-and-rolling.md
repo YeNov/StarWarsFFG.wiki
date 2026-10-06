@@ -50,6 +50,20 @@ Add roles such as Engineer or Co-pilot under **Configure Settings → Star Wars 
 Configure Crew Roles**. Each role has a **Role Name**, the **Role Skill** it rolls, and whether it
 **Use Handling** and **Use Weapons** are ticked.
 
+## GM: Adversary rank on a vehicle
+
+A named ship can be harder to hit, the way an NPC with the **Adversary** talent is: each rank
+upgrades the difficulty of attacks against it. Adversary is the only talent a vehicle accepts.
+
+1. Turn **Edit Mode** off on the vehicle, then drag the **Adversary** talent onto its sheet, from
+   your Talents compendium or the Items sidebar.
+2. Open the **Biography** tab (**Bio** on Codex II). The talent is listed there with its rank.
+3. Click the **edit** button on its row, make sure **Ranked?** is ticked, and set **Rank**.
+
+The ship's token then shows the rank as a badge (with **Show Adversary Count** on), and anyone who
+targets it gets the Adversary Pool switch in their roll dialog. [Setting up Adversary rank on a vehicle](Tutorial-05b-Setting-up-Adversary-rank-on-a-vehicle)
+has the whole walk-through, including a missing talent and the settings.
+
 ## GM: minion vehicle groups
 
 A squadron of identical ships can be one actor, like a minion group. In the vehicle's **Sheet

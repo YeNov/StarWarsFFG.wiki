@@ -26,7 +26,9 @@ you when you **target** the enemy before you roll.
 - **Switching is safe.** Dice you add or remove by hand stay when you switch between Base and
   Adversary, so you can compare the two and pick. [Chapter 9](Tutorial-09-Changing-a-roll-before-and-after) covers
   editing the pool, and the roll after it is posted.
-- **Vehicles can be adversaries too**, e.g. an ace's starfighter.
+- **Vehicles can be adversaries too**, e.g. an ace's starfighter. The GM gives a ship the talent
+  by dropping it on the vehicle's sheet: see
+  [Setting up Adversary rank on a vehicle](Tutorial-05b-Setting-up-Adversary-rank-on-a-vehicle).
 - Tokens with the talent show their rank as a badge.
 
 ## Defence: the other thing targeting does

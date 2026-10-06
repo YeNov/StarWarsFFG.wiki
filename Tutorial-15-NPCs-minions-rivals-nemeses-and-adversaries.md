@@ -52,7 +52,9 @@ ranks.
 - Players see the effect as the **Adversary Pool** switch in their dice dialog
   ([chapter 8](Tutorial-08-Rolling-against-adversaries)).
 - **Show Adversary Count** draws the rank on the token.
-- Vehicles can carry the talent too, so an ace's fighter or a capital ship is harder to hit.
+- Vehicles can carry the talent too, so an ace's fighter or a capital ship is harder to hit. Drop
+  it on the vehicle's sheet and set the rank on its Biography tab
+  ([how](Tutorial-05b-Setting-up-Adversary-rank-on-a-vehicle)).
 
 ![The Adversary talent with ranks on an NPC or ship](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/15-03-adversary-talent.webp)
 
