@@ -57,5 +57,5 @@ Next: [Edit Mode and Active Effects](Tutorial-06-Edit-Mode-and-Active-Effects)
 
 The reSpecialized project publishes an optional replacement for Morality — a ten-point
 Dark / Neutral / Light **Force Presence** scale with **Tranquility** alongside Conflict —
-and [Kelborn's SWFFG Force Presence](Extra-Modules) implements it. Under those rules the
+and [Kelborn's SWFFG Force Presence](https://github.com/YeNov/kelborns-swffg-force-presence) implements it. Under those rules the
 Morality score and the triggering roll described above no longer apply.
