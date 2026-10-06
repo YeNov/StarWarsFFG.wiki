@@ -9,5 +9,5 @@ Sixteen chapters for a table new to the system, with screenshots:
 
 ## [Extra modules](Extra-Modules)
 
-Optional add-ons: [Force Presence](Extra-Modules) (the reSpecialized morality rules),
-Dice Stacks, and FFG Star Wars Enhancements.
+Optional add-ons: [Force Presence](https://github.com/YeNov/kelborns-swffg-force-presence) (the reSpecialized morality rules),
+[Dice Stacks](https://github.com/YeNov/swffg-dice-stacks), and [FFG Star Wars Enhancements](https://github.com/YeNov/StarWarsFFG-Enhancements).
