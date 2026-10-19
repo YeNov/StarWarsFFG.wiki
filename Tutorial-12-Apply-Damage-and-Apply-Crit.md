@@ -114,6 +114,10 @@ There are two modes:
 Each roll of the weapon spends one round. On the Codex sheet the ammo chip is on the expanded
 weapon card with − / + buttons.
 
+With the FFG Star Wars Enhancements module's **special ammo**, a loaded special ammo takes the
+place of this counter: each shot spends from it and its spare magazines, and "Not enough ammo!"
+appears only when those run out. Choose no special ammo to go back to the weapon's own counter.
+
 ![A weapon's ammo counter](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/12-05-ammo-chip.webp)
 
 Next: [Healing: stimpacks and repair patches](Tutorial-13-Healing-stimpacks-and-repair-patches)
