@@ -37,6 +37,8 @@ Changes you make by hand stay yours: they survive switching between the base and
 
 ![The dice dialog with the dice table, upgrade buttons and Fixed Results open](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-01-roll-dialog-edit.webp)
 
+![The dice dialog's Optional buffs, with Hutt Cartel contacts ticked and its boost die in the preview](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-06-optional-buffs-dialog.webp)
+
 ## After the roll: editing the posted result
 
 Once the card is in chat, the dice on it can still be changed. **Right-click** a die on the card to

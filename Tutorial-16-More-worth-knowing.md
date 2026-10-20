@@ -35,18 +35,25 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
   attachments count against hard points. This is the homebrew layer under
   [chapter 6](Tutorial-06-Edit-Mode-and-Active-Effects)'s Active Effects.
 - **Optional buffs.** Weapons, armour, gear, talents and attachments have an **Optional buffs**
-  block under their Modifiers, on both sheet styles. Give a buff a name, such as "Hutt Cartel
-  contacts", and rows of the same kinds as modifiers: skill boosts and setbacks, extra ranks, added
-  symbols, dice upgrades. A buff does nothing until the player ticks it in the dice dialog
+  block under their Modifiers, on both sheet styles. Click its **+** (1), name the buff (2), such
+  as "Hutt Cartel contacts", and add rows with the buff's own **+** (3): the same kinds as
+  modifiers, such as skill boosts and setbacks, extra ranks, added symbols and dice upgrades. A
+  buff does nothing until the player ticks it in the dice dialog
   ([chapter 9](Tutorial-09-Changing-a-roll-before-and-after)).
   - Armour offers its buffs only while equipped; weapons and gear while carried; talents always.
   - Rows count once per item in a stack and once per talent rank. A weapon's own attack rows count
     once, on attacks with that weapon.
   - A talent dropped into a specialization tree, or an attachment installed on a weapon, keeps the
     buffs it had at that moment, as it does its modifiers.
-- **Carried.** Weapon, armour and gear rows have a suitcase toggle on both sheet styles. Untick it
-  for things left on the ship or at base: they stop counting toward encumbrance and offer no
-  optional buffs.
+
+  ![The Optional buffs block on a classic item sheet](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/16-01-optional-buffs-classic.webp)
+
+  ![The Optional buffs block on a Codex II item sheet](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/16-02-optional-buffs-codex.webp)
+- **Carried.** Weapon, armour and gear rows have a suitcase toggle (1) on both sheet styles. Untick
+  it for things left on the ship or at base: they stop counting toward encumbrance and offer no
+  optional buffs. A greyed suitcase means not carried.
+
+  ![The carried toggle on the classic sheet's gear list](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/16-03-carried-toggle.webp)
 - **Damaged items.** An item's damage condition adds setback to rolls with it, and a badly damaged
   one refuses to roll at all.
 - **Sheet Options** hold more per-document toggles than the chapters mention: Enable Force Pool,

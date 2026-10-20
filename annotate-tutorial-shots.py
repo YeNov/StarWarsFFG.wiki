@@ -41,6 +41,10 @@ SPECS: dict[str, list[str]] = {
     "04-02-group-manager": ["bulkXp"],
     "06-01-sheet-options": ["editMode"],
     "12-06-apply-parry": ["toggle", "supreme"],
+    "09-06-optional-buffs-dialog": ["buffTick"],
+    "16-01-optional-buffs-classic": ["addBuff", "buffName", "addRow"],
+    "16-02-optional-buffs-codex": ["addBuff", "buffName", "addRow"],
+    "16-03-carried-toggle": ["carried"],
 }
 
 
