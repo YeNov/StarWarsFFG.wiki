@@ -22,7 +22,8 @@ first target is used.
 1. Click **Apply Damage**.
 2. Check the numbers. Both are filled in and you can change them:
    - **Damage**: the weapon's damage plus the roll's successes.
-   - **Pierce**: the weapon's Pierce, plus 10 per rank of Breach.
+   - **Pierce**: the weapon's Pierce, plus 10 per rank of Breach. Against a vehicle, which has
+     armour rather than soak, it is 1 per rank of Breach and the weapon's Pierce doesn't count.
 3. Choose where it goes: **wounds** or **strain** for a character or nemesis, **hull trauma** or
    **system strain** for a vehicle. Minions and rivals always take wounds.
 4. Click **Apply**.
@@ -83,11 +84,14 @@ never enables it.
    - **Modifier**: +10 for each crit the target already has. This is filled in for you.
    - **Durable**: the target's Durable talent, subtracted automatically.
    - **Vicious**: the weapon's Vicious rating, +10 per rank. Use − / + to change it.
+   - **Lethal Blows**: the attacker's Lethal Blows talent, +10 per rank. Use − / + to change it.
+     Not shown for a vehicle, since the talent only adds to Critical Injuries.
    - **Table**: **Critical Injuries** for characters and NPCs, **Critical Damage** for vehicles.
 3. Click **Roll**.
 
 The result is posted to chat, the injury is added to the target's sheet, and its description is
-shown so everyone knows what it does.
+shown so everyone knows what it does. Both messages go to the same people who saw the attack, so a
+whispered or blind attack keeps its crit private.
 
 ![The Critical Roll dialog](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/12-03-apply-crit.webp)
 ![The injury on the target's sheet](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/12-04-crit-on-sheet.webp)

@@ -21,8 +21,8 @@ build them once from your own books: one table for characters and one for vehicl
    table is what counts.
 4. Do the same for vehicles, using type **Critical Damage**.
 
-The items must live in the **Items sidebar** (world items), not only in a compendium. Apply Crit
-only hands out results that point at a world item.
+The items can live in the **Items sidebar** or in a compendium: Apply Crit hands out whichever
+item a result points at.
 
 ![A Critical Injury item sheet with severity and description filled in](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/03-01-crit-item.webp)
 
@@ -30,8 +30,8 @@ only hands out results that point at a world item.
 
 1. Open the **Roll Tables** sidebar and create a table named exactly **Critical Injuries**.
 2. Set its formula to `1d100`.
-3. Drag each Critical Injury item from the Items sidebar onto the table. Each one becomes a result
-   linked to that item.
+3. Drag each Critical Injury item from the Items sidebar (or a compendium) onto the table. Each one
+   becomes a result linked to that item.
 4. Set each result's range to match the book (for example 01–05 for the first entry).
 5. Make a second table named exactly **Critical Damage** for vehicles, the same way.
 
@@ -42,11 +42,12 @@ only hands out results that point at a world item.
 - **Names.** Apply Crit lists every table whose name contains **Critical** (capital C). It
   pre-selects **Critical Injuries** for characters and NPCs and **Critical Damage** for vehicles, so
   use those exact names.
-- **Cover everything above 100.** Each crit a target already has adds +10, and Vicious adds +10
-  per rank, so rolls of 150 or more are normal. The book's last entry is open-ended (e.g. "151+");
-  give it a range that goes up to 1000 or so.
-- **Every result links to an item.** A text-only result, or one linked to a compendium entry, rolls
-  and shows in chat but gives the target nothing.
+- **Totals above 100 are normal.** Each crit a target already has adds +10, and Vicious and the
+  attacker's Lethal Blows add +10 per rank, so rolls of 150 or more come up. A total above your
+  last row lands on that row, so the book's open-ended last entry (e.g. "151+") can simply be
+  151–200. Leave no gaps between rows.
+- **Every result links to an item.** A text-only result rolls and shows in chat, but gives the
+  target nothing; Apply Crit warns you when that happens.
 
 ## Check it works
 
