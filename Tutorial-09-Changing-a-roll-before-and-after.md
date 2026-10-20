@@ -19,9 +19,17 @@ and a **Success chance** estimate that updates as you change things.
 - **Fixed Results** (the collapsed section) adds guaranteed symbols to the result: click **Success**,
   **Advantage**, **Triumph** and so on to add one each, without rolling for them. Useful for a
   talent that simply grants a symbol.
+- **Optional buffs** lists the situational bonuses on the character's weapons, armour, gear,
+  talents and attachments that fit this roll, all unticked (they are set up on the item; see
+  [chapter 16](Tutorial-16-More-worth-knowing#items-and-gear)). Tick one when it applies, say a
+  "Hutt Cartel contacts" buff on a Charm check: the preview and the success chance update, and
+  unticking puts the pool back as it was. The chat card names the buffs used. A Force power roll
+  offers none.
 - **Options** holds flavour text, a sound, and — for the GM — a share button that sends this pool
   to one player or to everyone. They each get a chat card with **"Click here to roll the dice
   pool."** Everyone rolls the same pool the GM built; it is not rebuilt from their own skills.
+  Optional buffs the GM ticked arrive ticked and locked; the player can still tick the
+  character's other buffs.
 - If the target has the Adversary talent, the pool switch sits at the top; see
   [chapter 8](Tutorial-08-Rolling-against-adversaries).
 
