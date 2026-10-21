@@ -54,12 +54,15 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
   JSON in a macro, and the item links to that macro. Editing the macro changes every item that
   links it.
   - **Getting started:** run `game.ffg.rollOptions.installLibrary()` once, as the GM, from a
-    script macro. It creates macros for Auto-fire, Intense Focus, Frenzied Attack, Guns Blazing,
-    Saber Swarm, True Aim, Sniper Shot and Point Blank in a **Roll options** macro folder. Then it
-    links them into every matching talent and quality on your actors, world items, unlinked
-    tokens and unlocked compendiums, and whispers you a report. Running it again changes nothing:
-    it never overwrites a macro you edited or a link you set. Locked compendiums are skipped and
-    named in the report.
+    script macro. It creates a macro for each entry in its library, in a **Roll options** macro
+    folder: the Auto-fire quality and about 270 talents from the core and reSpecialized trees,
+    such as Guns Blazing, Saber Swarm, Master Slicer and Quick Strike. Then it links them into
+    every matching talent and quality on your actors, world items, unlinked tokens and unlocked
+    compendiums, and whispers you a report. Running it again only adds what is missing: it never
+    overwrites a macro you edited or a link you set. Locked compendiums are skipped and named in
+    the report.
+  - **"By hand" in a hint** means the dialog can't do that part of the talent, such as adding
+    Force dice, swapping a skill's characteristic or spending a Destiny Point.
   - **Linking by hand:** talent, weapon, armour, gear, attachment and quality sheets have a
     **Roll options** list under Optional buffs, shown to the GM only. The windows that edit a
     quality or attachment on a weapon, and a talent in a specialization tree, have one too. Each
