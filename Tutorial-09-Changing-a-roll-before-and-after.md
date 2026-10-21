@@ -19,25 +19,61 @@ and a **Success chance** estimate that updates as you change things.
 - **Fixed Results** (the collapsed section) adds guaranteed symbols to the result: click **Success**,
   **Advantage**, **Triumph** and so on to add one each, without rolling for them. Useful for a
   talent that simply grants a symbol.
-- **Optional buffs** lists the situational bonuses on the character's weapons, armour, gear,
-  talents and attachments that fit this roll, all unticked (they are set up on the item; see
-  [chapter 16](Tutorial-16-More-worth-knowing#items-and-gear)). Tick one when it applies, say a
-  "Hutt Cartel contacts" buff on a Charm check: the preview and the success chance update, and
-  unticking puts the pool back as it was. The chat card names the buffs used. A Force power roll
-  offers none.
+- **The roll options card** hangs off the dialog's right edge when the roll has something to
+  offer: Two weapons, talent and quality options, and optional buffs. See
+  [the roll options card](#the-roll-options-card) below.
 - **Options** holds flavour text, a sound, and — for the GM — a share button that sends this pool
   to one player or to everyone. They each get a chat card with **"Click here to roll the dice
   pool."** Everyone rolls the same pool the GM built; it is not rebuilt from their own skills.
-  Optional buffs the GM ticked arrive ticked and locked; the player can still tick the
-  character's other buffs.
+  Whatever the GM ticked on the roll options card arrives ticked, and the player can untick it;
+  any strain an option costs is charged when the player rolls.
 - If the target has the Adversary talent, the pool switch sits at the top; see
   [chapter 8](Tutorial-08-Rolling-against-adversaries).
 
-Changes you make by hand stay yours: they survive switching between the base and adversary pools.
+Changes you make by hand stay yours: they survive switching between the base and adversary pools,
+and ticking or unticking anything on the roll options card.
 
 ![The dice dialog with the dice table, upgrade buttons and Fixed Results open](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-01-roll-dialog-edit.webp)
 
-![The dice dialog's Optional buffs, with Hutt Cartel contacts ticked and its boost die in the preview](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-06-optional-buffs-dialog.webp)
+### The roll options card
+
+Everything on the card starts unticked on every roll. Ticking a row updates the preview and the
+success chance at once, and unticking puts the pool back as it was. The tab (4) folds the card
+away and shows how many rows are ticked.
+
+- **Two weapons** (1), on attacks with a personal weapon: **Same skill** adds one difficulty die,
+  **Different skills** two. Roll with one of the weapons; the second hit is the table's to
+  resolve.
+- **Talents & qualities** (2) lists what the roller's talents, the weapon's qualities and their
+  other gear offer for this roll, from the macros the GM linked to them (see
+  [chapter 16](Tutorial-16-More-worth-knowing#items-and-gear)). Each row shows its cost in strain
+  (wounds, for a rival) and maneuvers, and some ask for an amount, such as Frenzied Attack's
+  strain or Sniper Shot's range bands. A greyed row says why: Guns Blazing waiting for Two
+  weapons, a cost that would take the character past their threshold, a minion that cannot
+  suffer strain, or no GM connected to take the charge.
+- **Optional buffs** list the situational bonuses on the character's weapons, armour, gear,
+  talents and attachments that fit this roll (they are set up on the item; see
+  [chapter 16](Tutorial-16-More-worth-knowing#items-and-gear)). Tick one when it applies, say a
+  "Hutt Cartel contacts" buff on a Charm check.
+- The footer (3) shows the character's strain after the roll.
+
+The strain is charged only once the roll has reached chat, through the GM's client, so two quick
+rolls never overwrite each other. If it cannot be charged, say another hit took the character to
+their threshold in the meantime, a warning says so and why. If the GM's client dropped out before
+confirming, the warning says the charge may or may not have gone through: check the character
+before charging it by hand. Maneuvers are only shown, so count them yourself, and nothing tracks
+"once per round".
+
+![The roll options card with Two weapons on the same skill, Guns Blazing ticked and the strain after the roll](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-07-roll-options-card.webp)
+
+![The roll options card's Optional buffs, with Hutt Cartel contacts ticked and its boost die in the preview](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-06-optional-buffs-dialog.webp)
+
+The chat card names each option used (1), with its rank or the amount chosen and what it cost,
+and a second line names the optional buffs. Options never change the weapon: Saber Swarm's
+Linked, Point Blank's extra damage and Sniper Shot's longer range are for the table to apply. A
+Force power roll offers no options or buffs.
+
+![A chat card naming Two weapons and Guns Blazing with its 2 strain](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-08-roll-options-chat.webp)
 
 ## After the roll: editing the posted result
 

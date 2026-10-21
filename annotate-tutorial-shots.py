@@ -42,9 +42,12 @@ SPECS: dict[str, list[str]] = {
     "06-01-sheet-options": ["editMode"],
     "12-06-apply-parry": ["toggle", "supreme"],
     "09-06-optional-buffs-dialog": ["buffTick"],
+    "09-07-roll-options-card": ["twoWeapons", "gunsBlazing", "footer", "foldTab"],
+    "09-08-roll-options-chat": ["line"],
     "16-01-optional-buffs-classic": ["addBuff", "buffName", "addRow"],
     "16-02-optional-buffs-codex": ["addBuff", "buffName", "addRow"],
     "16-03-carried-toggle": ["carried"],
+    "16-04-roll-option-links": ["link", "open", "drop"],
 }
 
 

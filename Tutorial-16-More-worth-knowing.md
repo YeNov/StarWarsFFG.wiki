@@ -49,6 +49,39 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
   ![The Optional buffs block on a classic item sheet](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/16-01-optional-buffs-classic.webp)
 
   ![The Optional buffs block on a Codex II item sheet](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/16-02-optional-buffs-codex.webp)
+- **Roll options** (GM). What a talent or quality offers on the dice dialog's roll options card
+  ([chapter 9](Tutorial-09-Changing-a-roll-before-and-after#the-roll-options-card)) is written as
+  JSON in a macro, and the item links to that macro. Editing the macro changes every item that
+  links it.
+  - **Getting started:** run `game.ffg.rollOptions.installLibrary()` once, as the GM, from a
+    script macro. It creates macros for Auto-fire, Intense Focus, Frenzied Attack, Guns Blazing,
+    Saber Swarm, True Aim, Sniper Shot and Point Blank in a **Roll options** macro folder. Then it
+    links them into every matching talent and quality on your actors, world items, unlinked
+    tokens and unlocked compendiums, and whispers you a report. Running it again changes nothing:
+    it never overwrites a macro you edited or a link you set. Locked compendiums are skipped and
+    named in the report.
+  - **Linking by hand:** talent, weapon, armour, gear, attachment and quality sheets have a
+    **Roll options** list under Optional buffs, shown to the GM only. The windows that edit a
+    quality or attachment on a weapon, and a talent in a specialization tree, have one too. Each
+    row is a linked macro (1): open it to edit its JSON (2), or use the bin to remove the link.
+    Drop a macro from the macro directory or the hotbar onto the list (3) to link it; a macro whose
+    JSON has errors is refused, with the errors listed. Players cannot change the links.
+  - **Writing the JSON:** a macro holds one option or a list of them. Every key is optional:
+
+    | Key | What it does |
+    | --- | --- |
+    | `label`, `hint` | The row's name (the item's name if left out) and a short reminder under it, such as "Once per round". |
+    | `offer` | When the row appears: `skills` (such as `["Ranged: Light"]`), `skillTypes` (`Combat`, `General`, `Knowledge`, `Social`, `Magic`), `attack: true` for attacks only, and `twoWeapons` (`"same"`, `"different"` or `"any"`), which greys the row until Two weapons matches. |
+    | `amount` | Lets the player pick a number from 1 to `max`: a number, `"ranks"` or `"forceRating"`. `label` names the box. |
+    | `cost` | `strain` and `maneuvers`: a number, or `"amount"` to follow the amount picked. Rivals pay strain as wounds. |
+    | `dice` | `boost`, `setback`, `removeSetback`, `difficulty`, `upgradeAbility`, `downgradeAbility`, `upgradeDifficulty`, `downgradeDifficulty`: a number (negative takes away), `"ranks"`, `"amount"` or `"forceRating"`. |
+
+    Guns Blazing, for example:
+    `[{"label": "Guns Blazing", "offer": {"skills": ["Ranged: Light"], "twoWeapons": "same"}, "cost": {"strain": 2}, "dice": {"difficulty": -1}}]`
+  - Saving an option macro with errors warns you and lists them; the dice dialog skips that macro
+    until it is fixed.
+
+  ![The Roll options list on a classic talent sheet](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/16-04-roll-option-links.webp)
 - **Carried.** Weapon, armour and gear rows have a suitcase toggle (1) on both sheet styles. Untick
   it for things left on the ship or at base: they stop counting toward encumbrance and offer no
   optional buffs. A greyed suitcase means not carried.
