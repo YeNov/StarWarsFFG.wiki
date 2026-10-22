@@ -55,14 +55,22 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
   links it.
   - **Getting started:** run `game.ffg.rollOptions.installLibrary()` once, as the GM, from a
     script macro. It creates a macro for each entry in its library, in a **Roll options** macro
-    folder: the Auto-fire quality and about 270 talents from the core and reSpecialized trees,
+    folder: the Auto-fire quality and about 210 talents from the core and reSpecialized trees,
     such as Guns Blazing, Saber Swarm, Master Slicer and Quick Strike. Then it links them into
     every matching talent and quality on your actors, world items, unlinked tokens and unlocked
     compendiums, and whispers you a report. Running it again only adds what is missing: it never
     overwrites a macro you edited or a link you set. Locked compendiums are skipped and named in
     the report.
-  - **"By hand" in a hint** means the dialog can't do that part of the talent, such as adding
-    Force dice, swapping a skill's characteristic or spending a Destiny Point.
+  - **What a ticked talent can do:** add dice or results (Advantage, Success, Triumph, Threat),
+    add your Force dice (your Force rating less the dice you have committed, once per check),
+    read the Destiny pool (Beginner's Luck), trade Boost dice for results (Assassinate
+    (Improved), Clanker Killer), roll with another characteristic or skill (Blending In, Martial
+    Prowess), or lower the difficulty, taking difficulty dice first and then challenge dice, down
+    to a floor such as Easy. Against The Odds only shows on a Daunting check or harder. An
+    either/or talent (Gatherer, Clanker Killer) has a switch under its row, and the chat card
+    names your pick.
+  - **"By hand" in a hint** means the dialog can't do that part of the talent, such as spending
+    Force points, adding damage or spending a Destiny Point.
   - **Linking by hand:** talent, weapon, armour, gear, attachment and quality sheets have a
     **Roll options** list under Optional buffs, shown to the GM only. The windows that edit a
     quality or attachment on a weapon, and a talent in a specialization tree, have one too. Each
@@ -74,10 +82,13 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
     | Key | What it does |
     | --- | --- |
     | `label`, `hint` | The row's name (the item's name if left out) and a short reminder under it, such as "Once per round". |
-    | `offer` | When the row appears: `skills` (such as `["Ranged: Light"]`), `skillTypes` (`Combat`, `General`, `Knowledge`, `Social`, `Magic`), `attack: true` for attacks only, and `twoWeapons` (`"same"`, `"different"` or `"any"`), which greys the row until Two weapons matches. |
-    | `amount` | Lets the player pick a number from 1 to `max`: a number, `"ranks"` or `"forceRating"`. `label` names the box. |
+    | `offer` | When the row appears: `skills` (such as `["Ranged: Light"]`), `skillTypes` (`Combat`, `General`, `Knowledge`, `Social`, `Magic`), `attack: true` for attacks only, `twoWeapons` (`"same"`, `"different"` or `"any"`), which greys the row until Two weapons matches, and `minDifficulty` (such as `4` for Daunting), which greys it until the check has that many difficulty and challenge dice. |
+    | `amount` | Lets the player pick a number from 1 to `max`: a number, `"ranks"`, `"forceRating"`, `"forceAvailable"`, `"destinyLight"` or `"destinyDark"`. Leave `max` out for no limit but the strain the character can take. `label` names the box. |
     | `cost` | `strain` and `maneuvers`: a number, or `"amount"` to follow the amount picked. Rivals pay strain as wounds. |
-    | `dice` | `boost`, `setback`, `removeSetback`, `difficulty`, `upgradeAbility`, `downgradeAbility`, `upgradeDifficulty`, `downgradeDifficulty`: a number (negative takes away), `"ranks"`, `"amount"` or `"forceRating"`. |
+    | `dice` | `boost`, `setback`, `removeSetback`, `difficulty`, `upgradeAbility`, `downgradeAbility`, `upgradeDifficulty`, `downgradeDifficulty`, the results `success`, `advantage`, `triumph`, `threat`, `failure`, `despair`, `force` (Force dice) and `removeBoost` (Boost dice traded away, up to those in the pool): a number (negative takes away) or a word: `"ranks"`, `"amount"`, `"forceRating"`, `"forceAvailable"` (Force rating less committed dice), `"destinyLight"`, `"destinyDark"` (the Destiny pool), with a minus in front to take away (`"-ranks"`). |
+    | `difficultyFloor` | Lowering the difficulty stops at this many dice (`1` is Easy). |
+    | `characteristic`, `skill` | Roll with this characteristic (such as `"Cunning"`) or with this skill's ranks instead. |
+    | `choices` | An either/or row: a list of `{"id", "label", "dice"}`, shown as a switch; the picked one's dice add to the option's. |
 
     Guns Blazing, for example:
     `[{"label": "Guns Blazing", "offer": {"skills": ["Ranged: Light"], "twoWeapons": "same"}, "cost": {"strain": 2}, "dice": {"difficulty": -1}}]`
