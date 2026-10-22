@@ -38,7 +38,8 @@ and ticking or unticking anything on the roll options card.
 ### The roll options card
 
 The card starts folded on every roll: click its tab (4) beside the dialog to open it, and again to
-fold it away; the tab shows how many rows are ticked. Everything on the card starts unticked.
+fold it away; the tab shows how many rows are ticked. Hover a talent or quality row to read its
+description. Everything on the card starts unticked.
 Ticking a row updates the preview and the success chance at once, and unticking puts the pool
 back as it was.
 
