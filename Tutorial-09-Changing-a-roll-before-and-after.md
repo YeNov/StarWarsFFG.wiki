@@ -37,9 +37,10 @@ and ticking or unticking anything on the roll options card.
 
 ### The roll options card
 
-Everything on the card starts unticked on every roll. Ticking a row updates the preview and the
-success chance at once, and unticking puts the pool back as it was. The tab (4) folds the card
-away and shows how many rows are ticked.
+The card starts folded on every roll: click its tab (4) beside the dialog to open it, and again to
+fold it away; the tab shows how many rows are ticked. Everything on the card starts unticked.
+Ticking a row updates the preview and the success chance at once, and unticking puts the pool
+back as it was.
 
 - **Two weapons** (1), on attacks with a personal weapon: **Same skill** adds one difficulty die,
   **Different skills** two. Roll with one of the weapons; the second hit is the table's to
