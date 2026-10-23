@@ -58,9 +58,13 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
     folder: the Auto-fire quality and about 210 talents from the core and reSpecialized trees,
     such as Guns Blazing, Saber Swarm, Master Slicer and Quick Strike. Then it links them into
     every matching talent and quality on your actors, world items, unlinked tokens and unlocked
-    compendiums, and whispers you a report. Running it again only adds what is missing: it never
-    overwrites a macro you edited or a link you set. Locked compendiums are skipped and named in
-    the report.
+    compendiums, and whispers you a report. Running it again adds what is missing and brings any
+    library macro you never edited up to the library's current text, in place, so its links keep
+    working; it never overwrites a macro you edited (the report names those whose library text
+    changed) or a link you set. Locked compendiums are skipped and named in the report.
+  - **After an update that changed library talents** (Rapid Reaction, Get The Drop, On The Lookout
+    and Ready for Anything moved to initiative rolls), run `installLibrary()` once more to update
+    those macros.
   - **What a ticked talent can do:** add dice or results (Advantage, Success, Triumph, Threat),
     add your Force dice (your Force rating less the dice you have committed, once per check),
     read the Destiny pool (Beginner's Luck), trade Boost dice for results (Assassinate
@@ -82,7 +86,7 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
     | Key | What it does |
     | --- | --- |
     | `label`, `hint` | The row's name (the item's name if left out) and a short reminder under it, such as "Once per round". |
-    | `offer` | When the row appears: `skills` (such as `["Ranged: Light"]`), `skillTypes` (`Combat`, `General`, `Knowledge`, `Social`, `Magic`), `attack: true` for attacks only, `twoWeapons` (`"same"`, `"different"` or `"any"`), which greys the row until Two weapons matches, and `minDifficulty` (such as `4` for Daunting), which greys it until the check has that many difficulty and challenge dice. |
+    | `offer` | When the row appears: `skills` (such as `["Ranged: Light"]`), `skillTypes` (`Combat`, `General`, `Knowledge`, `Social`, `Magic`), `attack: true` for attacks only, `twoWeapons` (`"same"`, `"different"` or `"any"`), which greys the row until Two weapons matches, `minDifficulty` (such as `4` for Daunting), which greys it until the check has that many difficulty and challenge dice, and `initiative`: `true` for initiative rolls only, `false` to keep it off them. |
     | `amount` | Lets the player pick a number from 1 to `max`: a number, `"ranks"`, `"forceRating"`, `"forceAvailable"`, `"destinyLight"` or `"destinyDark"`. Leave `max` out for no limit but the strain the character can take. `label` names the box. |
     | `cost` | `strain` and `maneuvers`: a number, or `"amount"` to follow the amount picked. Rivals pay strain as wounds. |
     | `dice` | `boost`, `setback`, `removeSetback`, `difficulty`, `upgradeAbility`, `downgradeAbility`, `upgradeDifficulty`, `downgradeDifficulty`, the results `success`, `advantage`, `triumph`, `threat`, `failure`, `despair`, `force` (Force dice) and `removeBoost` (Boost dice traded away, up to those in the pool): a number (negative takes away) or a word: `"ranks"`, `"amount"`, `"forceRating"`, `"forceAvailable"` (Force rating less committed dice), `"destinyLight"`, `"destinyDark"` (the Destiny pool), with a minus in front to take away (`"-ranks"`). |

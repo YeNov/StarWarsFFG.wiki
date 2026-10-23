@@ -18,6 +18,29 @@ side decides who fills the next slot of its kind. The combat tracker works that 
 
 The party's default skill is set by **Initiative Mode** at the top of the Group Manager.
 
+### Talents on initiative
+
+When you roll one combatant, the dialog carries the same **roll options card** as the dice dialog
+([chapter 9](Tutorial-09-Changing-a-roll-before-and-after#the-roll-options-card)), folded beside it.
+It lists the talents and optional buffs that fit the chosen skill: Rapid Reaction (strain for
+Successes), Get The Drop (type your Stealth ranks), On The Lookout (spend the Destiny Point
+yourself), Ready for Anything, and anything else that fits a Vigilance or Cool check, such as
+Intense Focus. Switching between Vigilance and Cool changes the list; rows that still fit stay
+ticked. Ticked rows go into the roll, the chat card names them, and their strain is charged once
+the roll has posted. Allies who benefit from Get The Drop or On The Lookout add the Success
+themselves, in the add row.
+
+**Roll All** and **Roll NPCs** roll everyone in one dialog, which has no card. When someone in the
+batch has an initiative talent, a prompt asks first:
+
+- **With talents**: everyone else rolls together in the usual dialog, then each of those with
+  talents gets a dialog of their own, with the card.
+- **All together**: one dialog for everyone, as before.
+
+A combatant that cannot roll no longer stops the others. One whose actor was deleted, a vehicle
+with no Pilot, or a character without the chosen skill is skipped with a warning naming them. A
+combatant added without a token still rolls.
+
 ![The Rolling Initiative dialog with the skill picker](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/10-01-initiative-dialog.webp)
 
 ## The tracker: slots, not people
@@ -39,8 +62,8 @@ taken yet reads **Unused … Slot**.
 
 ## Vehicles
 
-A vehicle rolls initiative through its **Pilot** crew member — with no pilot aboard it can't roll at
-all, and nothing appears on screen to tell you. Which role is used is configurable in **Configure
+A vehicle rolls initiative through its **Pilot** crew member, whose talents count on the card and who
+pays their strain. With no pilot aboard it can't roll at all, and a warning says so. Which role is used is configurable in **Configure
 Settings → Star Wars FFG → Crew Roles → Configure Crew Roles**; see
 [chapter 11](Tutorial-11-Vehicles-crew-and-rolling).
 
