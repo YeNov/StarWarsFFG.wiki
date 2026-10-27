@@ -62,6 +62,10 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
     library macro you never edited up to the library's current text, in place, so its links keep
     working; it never overwrites a macro you edited (the report names those whose library text
     changed) or a link you set. Locked compendiums are skipped and named in the report.
+  - **Deadly Accuracy** comes as one macro per combat skill, such as "Roll option: Deadly Accuracy
+    (Melee)". The library links the Ranged (Heavy) one to every Deadly Accuracy talent. For a
+    character who chose another skill, remove that link with the bin and drop the right skill's
+    macro on the talent; running the library again keeps your choice.
   - **After an update that changed library talents** (Rapid Reaction, Get The Drop, On The Lookout
     and Ready for Anything moved to initiative rolls), run `installLibrary()` once more to update
     those macros.
