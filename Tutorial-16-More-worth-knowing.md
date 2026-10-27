@@ -74,7 +74,7 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
     either/or talent (Gatherer, Clanker Killer) has a switch under its row, and the chat card
     names your pick.
   - **"By hand" in a hint** means the dialog can't do that part of the talent, such as spending
-    Force points, adding damage or spending a Destiny Point.
+    Force points, adding Pierce or spending a Destiny Point.
   - **Linking by hand:** talent, weapon, armour, gear, attachment and quality sheets have a
     **Roll options** list under Optional buffs, shown to the GM only. The windows that edit a
     quality or attachment on a weapon, and a talent in a specialization tree, have one too. Each
@@ -87,9 +87,10 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
     | --- | --- |
     | `label`, `hint` | The row's name (the item's name if left out) and a short reminder under it, such as "Once per round". |
     | `offer` | When the row appears: `skills` (such as `["Ranged: Light"]`), `skillTypes` (`Combat`, `General`, `Knowledge`, `Social`, `Magic`), `attack: true` for attacks only, `twoWeapons` (`"same"`, `"different"` or `"any"`), which greys the row until Two weapons matches, `minDifficulty` (such as `4` for Daunting), which greys it until the check has that many difficulty and challenge dice, and `initiative`: `true` for initiative rolls only, `false` to keep it off them. |
-    | `amount` | Lets the player pick a number from 1 to `max`: a number, `"ranks"`, `"forceRating"`, `"forceAvailable"`, `"destinyLight"` or `"destinyDark"`. Leave `max` out for no limit but the strain the character can take. `label` names the box. |
+    | `amount` | Lets the player pick a number from 1 to `max`: a number, `"ranks"`, `"forceRating"`, `"skillRank"`, `"forceAvailable"`, `"destinyLight"` or `"destinyDark"`. Leave `max` out for no limit but the strain the character can take. `label` names the box. |
     | `cost` | `strain` and `maneuvers`: a number, or `"amount"` to follow the amount picked. Rivals pay strain as wounds. |
-    | `dice` | `boost`, `setback`, `removeSetback`, `difficulty`, `upgradeAbility`, `downgradeAbility`, `upgradeDifficulty`, `downgradeDifficulty`, the results `success`, `advantage`, `triumph`, `threat`, `failure`, `despair`, `force` (Force dice) and `removeBoost` (Boost dice traded away, up to those in the pool): a number (negative takes away) or a word: `"ranks"`, `"amount"`, `"forceRating"`, `"forceAvailable"` (Force rating less committed dice), `"destinyLight"`, `"destinyDark"` (the Destiny pool), with a minus in front to take away (`"-ranks"`). |
+    | `dice` | `boost`, `setback`, `removeSetback`, `difficulty`, `upgradeAbility`, `downgradeAbility`, `upgradeDifficulty`, `downgradeDifficulty`, the results `success`, `advantage`, `triumph`, `threat`, `failure`, `despair`, `force` (Force dice) and `removeBoost` (Boost dice traded away, up to those in the pool): a number (negative takes away) or a word: `"ranks"`, `"amount"`, `"forceRating"`, `"skillRank"` (the rank of the skill being rolled), `"forceAvailable"` (Force rating less committed dice), `"destinyLight"`, `"destinyDark"` (the Destiny pool), with a minus in front to take away (`"-ranks"`). |
+    | `weapon` | `damage` and `critical`: what the option adds to the weapon's damage and critical rating for that attack, as a number or a word like the `dice` values (`{"damage": "ranks"}`, `{"critical": -1}`). Damage stays at 0 or more and crit at 1 or more. The row shows on attacks only. |
     | `difficultyFloor` | Lowering the difficulty stops at this many dice (`1` is Easy). |
     | `characteristic`, `skill` | Roll with this characteristic (such as `"Cunning"`) or with this skill's ranks instead. |
     | `choices` | An either/or row: a list of `{"id", "label", "dice"}`, shown as a switch; the picked one's dice add to the option's. |

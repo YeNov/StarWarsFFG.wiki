@@ -72,9 +72,12 @@ before charging it by hand. Maneuvers are only shown, so count them yourself, an
 ![The roll options card's Optional buffs, with Hutt Cartel contacts ticked and its boost die in the preview](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-06-optional-buffs-dialog.webp)
 
 The chat card names each option used (1), with its rank or the amount chosen and what it cost,
-and a second line names the optional buffs. Options never change the weapon: Saber Swarm's
-Linked, Point Blank's extra damage and Sniper Shot's longer range are for the table to apply. A
-Force power roll offers no options or buffs.
+and a second line names the optional buffs. An option can add to the weapon's damage or change
+its critical rating for that attack: Point Blank adds its ranks, and Deadly Accuracy your ranks
+in the skill you attack with (tick it only on the skill you chose for it). The chat line names
+the change, such as "Point Blank 2 (+2 damage)", the card shows the new damage and crit, and
+Apply Damage starts from them. Other weapon changes, such as Saber Swarm's Linked and Sniper
+Shot's longer range, are for the table to apply. A Force power roll offers no options or buffs.
 
 ![A chat card naming Two weapons and Guns Blazing with its 2 strain](https://raw.githubusercontent.com/wiki/YeNov/StarWarsFFG/images/09-08-roll-options-chat.webp)
 
