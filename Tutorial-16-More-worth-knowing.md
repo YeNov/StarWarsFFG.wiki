@@ -66,6 +66,17 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
     (Melee)". The library links the Ranged (Heavy) one to every Deadly Accuracy talent. For a
     character who chose another skill, remove that link with the bin and drop the right skill's
     macro on the talent; running the library again keeps your choice.
+  - **Genesys and other skill lists:** the library's Deadly Accuracy macros use the Star Wars skill
+    names, so make your own for your game's combat skills. Duplicate one of them in the macro
+    directory, rename the copy (say "Roll option: Deadly Accuracy (Melee-Light)"), open it and put
+    your skill in `"skills"`:
+    `[{"label": "Deadly Accuracy", "offer": {"skills": ["Melee-Light"], "attack": true}, "weapon": {"damage": "skillRank"}}]`
+    The name has to be the skill's key, which is not always what the sheet shows: Genesys shows
+    "Melee: Light" but its key is `Melee-Light`. Genesys combat keys are `Brawl`, `Gunnery`,
+    `Melee`, `Melee-Light`, `Melee-Heavy`, `Ranged`, `Ranged-Light` and `Ranged-Heavy`. For any
+    other list, select a character's token and run `Object.keys(canvas.tokens.controlled[0].actor.system.skills)`
+    in the browser console (F12). A wrong name is not an error: the row just never shows. Then
+    drop your macro on the talent as above.
   - **After an update that changed library talents** (Rapid Reaction, Get The Drop, On The Lookout
     and Ready for Anything moved to initiative rolls), run `installLibrary()` once more to update
     those macros.
