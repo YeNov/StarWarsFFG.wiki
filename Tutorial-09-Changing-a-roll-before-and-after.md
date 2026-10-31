@@ -55,7 +55,7 @@ back as it was.
   weapons, a cost that would take the character past their threshold, a minion that cannot
   suffer strain, or no GM connected to take the charge.
 - **Optional buffs** list the situational bonuses on the character's weapons, armour, gear,
-  talents and attachments that fit this roll (they are set up on the item; see
+  talents and attachments that fit this roll (and on a roll from a homestead, its upgrades') (they are set up on the item; see
   [chapter 16](Tutorial-16-More-worth-knowing#items-and-gear)). Tick one when it applies, say a
   "Hutt Cartel contacts" buff on a Charm check.
 - The footer (3) shows the character's strain after the roll.

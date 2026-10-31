@@ -152,6 +152,10 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
 - **Homestead actors** are a separate actor type with Description, Upgrades and Item Storage tabs.
   They open on the Codex II sheet too: drop homestead upgrades and gear onto it, and step stored
   items' quantities on the Storage tab.
+  The **Roll skill** button on either sheet (for the homestead's owners) asks which of your
+  characters rolls and which skill; type in the search box to narrow the list. The dice dialog
+  adds the upgrades' modifiers for that skill, and the roll options card offers their optional
+  buffs. Items in storage add nothing. The GM chooses from the player characters.
 - **Show GM Characters in Group Manager** adds GM-owned characters to the party list
   ([chapter 4](Tutorial-04-Group-Manager-Destiny-and-granting-XP)).
 - **Enable Old World Compatability** helps worlds carried over from much older system versions.
