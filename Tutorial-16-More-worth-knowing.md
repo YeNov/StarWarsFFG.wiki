@@ -149,8 +149,9 @@ exist. Everything lives under **Configure Settings → Star Wars FFG** unless st
 
 - **Tour Management** (Foundry's own Game Settings) has two guided tours: **Actor Guide** and
   **Edit Mode**. Both use the Default sheet.
-- **Homestead actors** are a separate actor type with Description, Upgrades and Item Storage tabs,
-  on the Default sheet only.
+- **Homestead actors** are a separate actor type with Description, Upgrades and Item Storage tabs.
+  They open on the Codex II sheet too: drop homestead upgrades and gear onto it, and step stored
+  items' quantities on the Storage tab.
 - **Show GM Characters in Group Manager** adds GM-owned characters to the party list
   ([chapter 4](Tutorial-04-Group-Manager-Destiny-and-granting-XP)).
 - **Enable Old World Compatability** helps worlds carried over from much older system versions.
