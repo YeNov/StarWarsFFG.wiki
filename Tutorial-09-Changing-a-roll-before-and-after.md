@@ -38,7 +38,9 @@ and ticking or unticking anything on the roll options card.
 ### The roll options card
 
 The card starts folded on every roll: click its tab (4) beside the dialog to open it, and again to
-fold it away; the tab shows how many rows are ticked. Initiative rolls carry it too
+fold it away; the tab shows how many rows are ticked. A **red dot** on the tab means the card holds
+something this roll can use: Two weapons, an optional buff, or an option that isn't greyed out.
+With no dot, everything on it is greyed out, so there's no need to open it. Initiative rolls carry it too
 ([chapter 10](Tutorial-10-Initiative-and-the-combat-tracker#talents-on-initiative)). Hover a talent or quality row to read its
 description. Everything on the card starts unticked.
 Ticking a row updates the preview and the success chance at once, and unticking puts the pool
