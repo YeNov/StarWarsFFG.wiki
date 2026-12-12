@@ -78,8 +78,9 @@ week. The **Crits** tab tracks that against the campaign day the GM advances on 
 
 Each injury card carries two recovery paths, and each shows either a button or a countdown:
 
-- **Roll Resilience** — the character shrugs it off themselves. On a net success the injury is
-  removed. It only appears on injuries mild enough to self-heal.
+- **Roll Resilience** — the character shrugs it off themselves: a Resilience check with one
+  difficulty die per point of the injury's severity. On a net success the injury is removed. Only
+  the character's owner and the GM see this button.
 - **Medicine Failed** — records that someone's Medicine check to treat it failed this week, so that
   attempt is used up. Vehicles have **Failed** for a Mechanics attempt instead.
 
